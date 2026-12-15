@@ -11,7 +11,15 @@ run = "tsc"
 
 [tasks.test]
 description = "Run the test suite"
-run = "node --test 'src/**/*.test.ts'"
+run = "vitest run"
+
+[tasks.dev]
+description = "Run the site locally"
+run = "vite"
+
+[tasks.build]
+description = "Build the site into dist/"
+run = "vite build"
 
 [tasks.fixture]
 description = "Save the live page, or a Wayback snapshot by timestamp, as a parser test fixture"

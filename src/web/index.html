@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>when will my Einbürgerungstest be marked?</title>
+  <meta name="description"
+    content="BAMF is currently marking tests taken up to {{date}}. enter your test date to see roughly when yours will be marked." />
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png" />
+  <link id="favicon" rel="icon" type="image/svg+xml" href="{{faviconSvg}}" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="module" src="./main.ts"></script>
+</head>
+
+<body class="bg-background text-foreground antialiased">
+  <header class="px-4 pt-4 sm:px-6 sm:pt-6">
+    <h1 class="flex items-center gap-2 text-lg font-semibold">
+      <span class="size-7 shrink-0 [&>svg]:size-full" aria-hidden="true">{{logo}}</span>
+      bamf, wtf?
+    </h1>
+  </header>
+
+  <main class="mx-auto max-w-2xl px-4 text-center">
+    <section class="flex flex-col items-center pt-[10svh]">
+      <p class="text-muted-foreground">marking tests up to</p>
+      <p class="mt-2 text-5xl font-semibold tracking-tight sm:text-8xl">{{date}}</p>
+      <p class="mt-4 text-muted-foreground">
+        <span class="badge">{{lag}}</span>
+        days behind
+      </p>
+      <p class="mt-2 text-muted-foreground text-xs">last updated: {{updatedAt}}</p>
+
+      <label for="mine" class="mt-14 text-muted-foreground">when did you take your test?</label>
+      <input id="mine" type="date"
+        class="mt-2 w-full max-w-xs rounded-lg border border-border bg-background px-4 py-3 text-center text-lg focus:border-primary focus:ring-2 focus:ring-primary/30 focus:outline-none" />
+      <div id="mine-result" class="invisible mt-4 w-full max-w-xs rounded-lg bg-muted p-5" aria-live="polite">
+        <p id="mine-label" class="text-muted-foreground">eta <span id="mine-around">around</span></p>
+        <p class="mt-1 text-3xl font-semibold tracking-tight">
+          <span id="mine-date">5 Feb 2027</span>
+          <span id="mine-marked" hidden>already marked</span>
+          <span id="mine-soon" hidden>any day now</span>
+        </p>
+        <p id="mine-days" class="mt-1 text-muted-foreground text-xs">
+          (in
+          <span id="mine-days-badge" class="badge">52</span>
+          <span id="mine-day" hidden>day</span><span id="mine-days-unit">days</span>)
+        </p>
+      </div>
+    </section>
+
+    <div id="chart" data-title="history" data-x-label="date updated" data-y-label="days behind"
+      class="mt-16 text-muted-foreground [&_h2]:font-medium [&_h2]:text-foreground"></div>
+
+    <footer class="mt-16 space-y-1 border-t border-border py-6 text-sm text-muted-foreground">
+      <p>
+        data from the <a class="underline underline-offset-2"
+          href="https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html">BAMF
+          website</a>, not affiliated with BAMF
+      </p>
+      <p>
+        last updated: {{updatedAt}}
+      </p>
+      <p>
+        raw data:
+        <a class="underline underline-offset-2" href="./api/current.json">current.json</a>,
+        <a class="underline underline-offset-2" href="./api/history.json">history.json</a>
+      </p>
+    </footer>
+  </main>
+</body>
+
+</html>

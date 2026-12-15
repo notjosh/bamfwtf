@@ -1,6 +1,6 @@
 import { ParseError, parseProcessedThrough } from "../lib/parse.ts";
 import type { Entry } from "../lib/schemas.ts";
-import { collapseEntries, makeEntry, readCurrent, readHistory, writeCurrent, writeHistory } from "../lib/store.ts";
+import { collapseEntries, makeEntry, readHistory, writeHistory } from "../lib/store.ts";
 import { fetchSnapshot, listSnapshots, snapshotUrl, timestampToInstant } from "../lib/wayback.ts";
 
 const timestamps = await listSnapshots();
@@ -35,17 +35,17 @@ for (const [i, timestamp] of timestamps.entries()) {
 }
 
 const history = await readHistory();
-const scraped = history.entries.filter((entry) => entry.source === "scrape");
-history.entries = collapseEntries([...waybackEntries, ...scraped]);
-await writeHistory(history);
+const scraped = history?.entries.filter((entry) => entry.source === "scrape") ?? [];
+const entries = collapseEntries([...waybackEntries, ...scraped]);
 
-const current = await readCurrent();
-const latest = history.entries.at(-1);
-if (current && latest) {
-  await writeCurrent(latest, Temporal.Instant.from(current.updatedAt));
+// before the first scrape, the newest snapshot is the last time anything confirmed the date
+const updatedAt = history?.updatedAt ?? entries.at(-1)?.recordedAt;
+if (!updatedAt) {
+  throw new Error("No snapshots had a date, nothing to write");
 }
+await writeHistory(entries, Temporal.Instant.from(updatedAt));
 
-console.log(`wrote ${history.entries.length} entries (${waybackEntries.length} snapshots parsed, ${withoutDate} without a date)`);
+console.log(`wrote ${entries.length} entries (${waybackEntries.length} snapshots parsed, ${withoutDate} without a date)`);
 
 if (failures > 0) {
   console.error(`${failures} snapshots failed to download, re-run to retry, cached ones are skipped`);

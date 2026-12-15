@@ -1,39 +1,21 @@
 import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import type * as z from "zod";
 import { lagDays } from "./dates.ts";
-import { type Current, CurrentSchema, type Entry, type History, HistorySchema } from "./schemas.ts";
+import { type Entry, type History, HistorySchema } from "./schemas.ts";
 
-const API_DIR = new URL("../../public/api/", import.meta.url);
-const HISTORY_FILE = new URL("history.json", API_DIR);
-const CURRENT_FILE = new URL("current.json", API_DIR);
+const HISTORY_FILE = new URL("../../data/history.json", import.meta.url);
 
-async function readJson<T>(file: URL, schema: z.ZodType<T>): Promise<T | undefined> {
-  if (!existsSync(file)) {
+export async function readHistory(): Promise<History | undefined> {
+  if (!existsSync(HISTORY_FILE)) {
     return undefined;
   }
-  return schema.parse(JSON.parse(await readFile(file, "utf8")));
+  return HistorySchema.parse(JSON.parse(await readFile(HISTORY_FILE, "utf8")));
 }
 
-async function writeJson<T>(file: URL, schema: z.ZodType<T>, data: T): Promise<void> {
-  await mkdir(API_DIR, { recursive: true });
-  await writeFile(file, `${JSON.stringify(schema.parse(data), null, 2)}\n`);
-}
-
-export async function readHistory(): Promise<History> {
-  return (await readJson(HISTORY_FILE, HistorySchema)) ?? { entries: [] };
-}
-
-export async function writeHistory(history: History): Promise<void> {
-  await writeJson(HISTORY_FILE, HistorySchema, history);
-}
-
-export async function readCurrent(): Promise<Current | undefined> {
-  return readJson(CURRENT_FILE, CurrentSchema);
-}
-
-export async function writeCurrent(entry: Entry, updatedAt: Temporal.Instant): Promise<void> {
-  await writeJson(CURRENT_FILE, CurrentSchema, { entry, updatedAt: toTimestamp(updatedAt) });
+export async function writeHistory(entries: Entry[], updatedAt: Temporal.Instant): Promise<void> {
+  const history = HistorySchema.parse({ updatedAt: toTimestamp(updatedAt), entries });
+  await mkdir(new URL(".", HISTORY_FILE), { recursive: true });
+  await writeFile(HISTORY_FILE, `${JSON.stringify(history, null, 2)}\n`);
 }
 
 function toTimestamp(instant: Temporal.Instant): string {
@@ -53,7 +35,7 @@ export function makeEntry(
   return { date: date.toString(), recordedAt: toTimestamp(recordedAt), lag, source, snapshot };
 }
 
-/** Sorts by recordedAt and drops repeats of an unchanged date, keeping the earliest recording. */
+/** sorts by `recordedAt` and drops repeats of an unchanged date, keeping the earliest recording */
 export function collapseEntries(entries: Entry[]): Entry[] {
   const sorted = entries.toSorted((a, b) => a.recordedAt.localeCompare(b.recordedAt));
   return sorted.filter((entry, i) => i === 0 || entry.date !== sorted[i - 1].date);

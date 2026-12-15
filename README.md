@@ -22,7 +22,7 @@ New data is fetched (via GitHub actions) daily-ish, unless they start CAPTCHA-in
 }
 ```
 
-`/api/history.json` lists every change, oldest first, as `{ "entries": [...] }`.
+`/api/history.json` lists every change, oldest first, as `{ "updatedAt": "...", "entries": [...] }`. It's the same file as `data/history.json`, and `current.json` is its last entry.
 
 - `date`: tests sat on or before this date have been marked.
 - `recordedAt`: when the date first appeared. For `wayback` entries it's the snapshot time, so the real change may be earlier.
@@ -37,7 +37,8 @@ Schemas are in `src/lib/schemas.ts`.
 mise install && pnpm install
 mise run check     # type-check
 mise run test
-mise run scrape    # update public/api/ from the live page
+mise run dev       # the site, at localhost:5173
+mise run scrape    # update data/ from the live page
 mise run backfill  # rebuild Wayback history (cached, safe to re-run)
 ```
 

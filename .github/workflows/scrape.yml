@@ -16,6 +16,8 @@ jobs:
   scrape:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      changed: ${{ steps.scrape.outputs.changed }}
     steps:
       - uses: actions/checkout@v7
       - uses: jdx/mise-action@v5
@@ -33,6 +35,17 @@ jobs:
           GIT_COMMITTER_NAME: github-actions[bot]
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
         run: |
-          git add public/api
+          git add data
           git commit -m "$MESSAGE"
           git push
+
+  # pushes made with GITHUB_TOKEN don't trigger other workflows, so deploy from here.
+  # this includes the daily heartbeat, which keeps the baked-in lag current
+  deploy:
+    needs: scrape
+    if: needs.scrape.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

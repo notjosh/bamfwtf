@@ -17,6 +17,7 @@ export const EntrySchema = z
   );
 
 export const HistorySchema = z.object({
+  updatedAt: Timestamp,
   entries: z
     .array(EntrySchema)
     .refine((entries) => entries.every((entry, i) => i === 0 || entries[i - 1].recordedAt <= entry.recordedAt), {

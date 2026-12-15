@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* semantic colours (shadcn/ui naming) picked from the tailwind palette, so the markup doesn't need dark: variants */
+:root {
+  color-scheme: light dark;
+  --background: var(--color-white);
+  --foreground: var(--color-neutral-900);
+  --muted: var(--color-neutral-100);
+  --muted-foreground: var(--color-neutral-600);
+  --border: var(--color-neutral-300);
+  --primary: var(--color-blue-600);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: var(--color-neutral-950);
+    --foreground: var(--color-neutral-100);
+    --muted: var(--color-neutral-900);
+    --muted-foreground: var(--color-neutral-400);
+    --border: var(--color-neutral-700);
+    --primary: var(--color-blue-500);
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+}
+
+/*
+ * a number in a blue box, matching the favicon. text-box trims the line down to cap height and
+ * baseline, so equal padding centres the digits, and the box's baseline stays the text's baseline
+ */
+@utility badge {
+  @apply inline-block min-w-[1.5em] rounded-[0.35em] bg-primary px-[0.25em] py-[0.4em] text-center leading-none font-bold text-white;
+  text-box: trim-both cap alphabetic;
+}
