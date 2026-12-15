@@ -1,0 +1,38 @@
+name: Scrape
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: jdx/mise-action@v5
+      - run: pnpm install --frozen-lockfile
+      - id: scrape
+        run: mise run scrape
+      - name: Commit data changes
+        if: steps.scrape.outputs.changed == 'true'
+        env:
+          MESSAGE: ${{ steps.scrape.outputs.message }}
+          
+          # GitHub's noreply address for the github-actions[bot] account (user ID 41898282), so commits show the bot's avatar
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git add public/api
+          git commit -m "$MESSAGE"
+          git push

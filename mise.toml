@@ -1,0 +1,26 @@
+[tools]
+node = "26"
+pnpm = "12"
+
+[env]
+_.path = ["{{config_root}}/node_modules/.bin"]
+
+[tasks.check]
+description = "Type-check the project"
+run = "tsc"
+
+[tasks.test]
+description = "Run the test suite"
+run = "node --test 'src/**/*.test.ts'"
+
+[tasks.fixture]
+description = "Save the live page, or a Wayback snapshot by timestamp, as a parser test fixture"
+run = "node src/scripts/fixture.ts"
+
+[tasks.scrape]
+description = "Fetch the BAMF page and record the processing date if it changed"
+run = "node src/scripts/scrape.ts"
+
+[tasks.backfill]
+description = "Rebuild history from Wayback Machine snapshots"
+run = "node src/scripts/backfill.ts"

@@ -1,0 +1,535 @@
+{
+  "entries": [
+    {
+      "date": "2022-12-27",
+      "recordedAt": "2023-05-25T17:23:27Z",
+      "lag": 149,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230525172327/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-01-10",
+      "recordedAt": "2023-05-30T15:20:21Z",
+      "lag": 140,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230530152021/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-02-10",
+      "recordedAt": "2023-07-12T09:41:06Z",
+      "lag": 152,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230712094106/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-03-01",
+      "recordedAt": "2023-07-22T09:24:20Z",
+      "lag": 143,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230722092420/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-04-05",
+      "recordedAt": "2023-08-07T11:51:03Z",
+      "lag": 124,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230807115103/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-05-15",
+      "recordedAt": "2023-08-14T14:20:05Z",
+      "lag": 91,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230814142005/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-05-31",
+      "recordedAt": "2023-08-16T07:50:49Z",
+      "lag": 77,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230816075049/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-06-12",
+      "recordedAt": "2023-08-22T06:12:55Z",
+      "lag": 71,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230822061255/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-06-26",
+      "recordedAt": "2023-08-29T17:53:15Z",
+      "lag": 64,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230829175315/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-07-11",
+      "recordedAt": "2023-09-05T13:58:33Z",
+      "lag": 56,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230905135833/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-07-19",
+      "recordedAt": "2023-09-13T07:36:23Z",
+      "lag": 56,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230913073623/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-08-22",
+      "recordedAt": "2023-09-20T09:00:26Z",
+      "lag": 29,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230920090026/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-09-05",
+      "recordedAt": "2023-09-27T13:49:23Z",
+      "lag": 22,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20230927134923/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-09-21",
+      "recordedAt": "2023-10-26T18:34:50Z",
+      "lag": 35,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20231026183450/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-11-09",
+      "recordedAt": "2023-12-02T15:32:52Z",
+      "lag": 23,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20231202153252/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-11-30",
+      "recordedAt": "2023-12-20T01:44:19Z",
+      "lag": 20,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20231220014419/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2023-12-13",
+      "recordedAt": "2024-01-20T01:04:07Z",
+      "lag": 38,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240120010407/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-03-07",
+      "recordedAt": "2024-04-05T02:52:29Z",
+      "lag": 29,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240405025229/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-03-13",
+      "recordedAt": "2024-04-11T09:35:17Z",
+      "lag": 29,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240411093517/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-04-15",
+      "recordedAt": "2024-05-12T11:14:42Z",
+      "lag": 27,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240512111442/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-04-18",
+      "recordedAt": "2024-05-19T21:15:47Z",
+      "lag": 31,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240519211547/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-04-26",
+      "recordedAt": "2024-06-02T12:46:08Z",
+      "lag": 37,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240602124608/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-05-09",
+      "recordedAt": "2024-06-17T23:33:34Z",
+      "lag": 40,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240617233334/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-05-10",
+      "recordedAt": "2024-06-20T20:33:28Z",
+      "lag": 41,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240620203328/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-05-15",
+      "recordedAt": "2024-07-01T18:07:37Z",
+      "lag": 47,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240701180737/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-05-20",
+      "recordedAt": "2024-07-04T17:52:05Z",
+      "lag": 45,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240704175205/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-05-29",
+      "recordedAt": "2024-07-20T20:45:06Z",
+      "lag": 52,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240720204506/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-06-11",
+      "recordedAt": "2024-07-23T13:04:06Z",
+      "lag": 42,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240723130406/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-06-28",
+      "recordedAt": "2024-08-24T07:11:03Z",
+      "lag": 57,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240824071103/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-07-09",
+      "recordedAt": "2024-09-01T17:30:20Z",
+      "lag": 54,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240901173020/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-07-11",
+      "recordedAt": "2024-09-06T03:24:46Z",
+      "lag": 57,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240906032446/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-07-15",
+      "recordedAt": "2024-09-12T09:32:56Z",
+      "lag": 59,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240912093256/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-08-09",
+      "recordedAt": "2024-09-30T15:46:08Z",
+      "lag": 52,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20240930154608/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-09-27",
+      "recordedAt": "2024-11-03T08:53:27Z",
+      "lag": 37,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20241103085327/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-10-02",
+      "recordedAt": "2024-11-11T12:46:11Z",
+      "lag": 40,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20241111124611/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-10-17",
+      "recordedAt": "2024-12-05T00:30:54Z",
+      "lag": 49,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20241205003054/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-11-06",
+      "recordedAt": "2024-12-24T17:04:36Z",
+      "lag": 48,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20241224170436/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-11-07",
+      "recordedAt": "2025-01-02T19:40:21Z",
+      "lag": 56,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250102194021/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-11-11",
+      "recordedAt": "2025-01-16T06:24:55Z",
+      "lag": 66,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250116062455/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-11-19",
+      "recordedAt": "2025-01-22T12:37:32Z",
+      "lag": 64,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250122123732/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-11-27",
+      "recordedAt": "2025-01-31T01:47:46Z",
+      "lag": 65,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250131014746/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-11-29",
+      "recordedAt": "2025-02-07T08:00:19Z",
+      "lag": 70,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250207080019/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-12-04",
+      "recordedAt": "2025-02-14T23:37:36Z",
+      "lag": 73,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250214233736/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-12-09",
+      "recordedAt": "2025-02-21T18:04:06Z",
+      "lag": 74,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250221180406/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2024-12-27",
+      "recordedAt": "2025-03-02T10:52:54Z",
+      "lag": 65,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250302105254/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-01-08",
+      "recordedAt": "2025-03-09T23:18:15Z",
+      "lag": 61,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250309231815/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-01-24",
+      "recordedAt": "2025-03-30T17:21:13Z",
+      "lag": 65,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250330172113/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-02-04",
+      "recordedAt": "2025-04-01T21:40:04Z",
+      "lag": 56,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250401214004/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-02-07",
+      "recordedAt": "2025-04-10T21:24:32Z",
+      "lag": 62,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250410212432/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-02-12",
+      "recordedAt": "2025-04-16T12:38:36Z",
+      "lag": 63,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250416123836/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-02-20",
+      "recordedAt": "2025-04-24T11:38:33Z",
+      "lag": 63,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250424113833/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-02-26",
+      "recordedAt": "2025-05-03T07:02:17Z",
+      "lag": 66,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250503070217/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-02-27",
+      "recordedAt": "2025-05-11T19:50:12Z",
+      "lag": 73,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250511195012/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-03-03",
+      "recordedAt": "2025-05-13T17:16:41Z",
+      "lag": 71,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250513171641/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-03-20",
+      "recordedAt": "2025-06-05T14:05:26Z",
+      "lag": 77,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250605140526/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-03-31",
+      "recordedAt": "2025-06-19T00:08:49Z",
+      "lag": 80,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250619000849/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-04-16",
+      "recordedAt": "2025-06-24T15:43:44Z",
+      "lag": 69,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250624154344/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-04-22",
+      "recordedAt": "2025-06-30T11:43:45Z",
+      "lag": 69,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250630114345/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-04-30",
+      "recordedAt": "2025-07-07T17:36:15Z",
+      "lag": 68,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250707173615/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-05-07",
+      "recordedAt": "2025-07-14T12:30:16Z",
+      "lag": 68,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250714123016/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-05-23",
+      "recordedAt": "2025-07-28T06:24:22Z",
+      "lag": 66,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250728062422/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-06-06",
+      "recordedAt": "2025-08-04T11:52:50Z",
+      "lag": 59,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250804115250/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-06-13",
+      "recordedAt": "2025-08-21T03:54:27Z",
+      "lag": 69,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250821035427/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-06-23",
+      "recordedAt": "2025-08-27T20:41:37Z",
+      "lag": 65,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250827204137/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-07-18",
+      "recordedAt": "2025-09-12T12:35:44Z",
+      "lag": 56,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20250912123544/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-08-27",
+      "recordedAt": "2025-10-05T00:35:24Z",
+      "lag": 39,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20251005003524/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-09-22",
+      "recordedAt": "2025-10-19T08:08:20Z",
+      "lag": 27,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20251019080820/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-10-21",
+      "recordedAt": "2025-11-12T03:56:04Z",
+      "lag": 22,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20251112035604/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-11-14",
+      "recordedAt": "2025-12-16T19:09:13Z",
+      "lag": 32,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20251216190913/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-11-24",
+      "recordedAt": "2026-01-08T02:16:13Z",
+      "lag": 45,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260108021613/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2025-12-30",
+      "recordedAt": "2026-01-30T17:14:08Z",
+      "lag": 31,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260130171408/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2026-04-20",
+      "recordedAt": "2026-07-08T16:38:52Z",
+      "lag": 79,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260708163852/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2026-06-22",
+      "recordedAt": "2026-09-04T18:32:50Z",
+      "lag": 74,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260904183250/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2026-07-31",
+      "recordedAt": "2026-10-21T21:06:27Z",
+      "lag": 82,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261021210627/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2026-09-04",
+      "recordedAt": "2026-11-14T11:32:44Z",
+      "lag": 71,
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261114113244/https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+    },
+    {
+      "date": "2026-10-19",
+      "recordedAt": "2026-12-15T18:48:39Z",
+      "lag": 57,
+      "source": "scrape"
+    }
+  ]
+}
