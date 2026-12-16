@@ -1,3 +1,4 @@
+import { errorMessage } from "../lib/errors.ts";
 import { ParseError, parseProcessedThrough } from "../lib/parse.ts";
 import type { Entry } from "../lib/schemas.ts";
 import { collapseEntries, makeEntry, readHistory, writeHistory } from "../lib/store.ts";
@@ -17,7 +18,7 @@ for (const [i, timestamp] of timestamps.entries()) {
     html = await fetchSnapshot(timestamp);
   } catch (error) {
     failures++;
-    console.warn(`${label} fetch failed: ${error}`);
+    console.warn(`${label} fetch failed: ${errorMessage(error)}`);
     continue;
   }
 

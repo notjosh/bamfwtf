@@ -1,6 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { berlinDate } from "../lib/dates.ts";
+import { errorMessage } from "../lib/errors.ts";
 import { http } from "../lib/http.ts";
 import { PAGE_URL, parseProcessedThrough } from "../lib/parse.ts";
 import { fetchSnapshot } from "../lib/wayback.ts";
@@ -22,5 +23,5 @@ console.log(`saved test/fixtures/${name}`);
 try {
   console.log(`parser returns ${parseProcessedThrough(html)}, check it against the page, then add it to src/lib/parse.test.ts`);
 } catch (error) {
-  console.log(`parser fails (${error}), add the expected date to src/lib/parse.test.ts and fix src/lib/parse.ts`);
+  console.log(`parser fails (${errorMessage(error)}), add the expected date to src/lib/parse.test.ts and fix src/lib/parse.ts`);
 }

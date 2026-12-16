@@ -1,5 +1,6 @@
 import ky from "ky";
 import { Agent, interceptors, request } from "undici";
+import { errorMessage } from "./errors.ts";
 
 const redirectingAgent = new Agent().compose(interceptors.redirect({ maxRedirections: 5 }));
 
@@ -8,11 +9,20 @@ const redirectingAgent = new Agent().compose(interceptors.redirect({ maxRedirect
  * using it with a 429. undici's `request()` sends only the headers we set, so we diy
  */
 async function fetchWithoutBrowserHeaders(input: Request): Promise<Response> {
-  const response = await request(input.url, {
-    headers: Object.fromEntries(input.headers),
-    signal: input.signal,
-    dispatcher: redirectingAgent,
-  });
+  let response;
+  try {
+    response = await request(input.url, {
+      headers: Object.fromEntries(input.headers),
+      signal: input.signal,
+      dispatcher: redirectingAgent,
+    });
+  } catch (error) {
+    if (input.signal.aborted) {
+      throw error;
+    }
+    // ky only retries network errors shaped like the built-in fetch's, so throw what it would
+    throw new TypeError("fetch failed", { cause: error });
+  }
   const headers = new Headers();
   for (const [name, value] of Object.entries(response.headers)) {
     for (const item of [value ?? []].flat()) {
@@ -33,5 +43,12 @@ export const http = ky.create({
     maxRetryAfter: 300_000,
     retryOnTimeout: true,
     jitter: true,
+  },
+  hooks: {
+    beforeRetry: [
+      ({ error, retryCount }) => {
+        console.warn(`retry ${retryCount} after: ${errorMessage(error)}`);
+      },
+    ],
   },
 });

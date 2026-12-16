@@ -1,11 +1,20 @@
 import { appendFile } from "node:fs/promises";
 import { berlinDate } from "../lib/dates.ts";
+import { errorMessage } from "../lib/errors.ts";
 import { http } from "../lib/http.ts";
 import { PAGE_URL, parseProcessedThrough } from "../lib/parse.ts";
 import { makeEntry, readHistory, writeHistory } from "../lib/store.ts";
 
 const now = Temporal.Now.instant();
-const date = parseProcessedThrough(await http.get(PAGE_URL).text());
+
+let html: string;
+try {
+  html = await http.get(PAGE_URL).text();
+} catch (error) {
+  console.error(`gave up: ${errorMessage(error)}`);
+  process.exit(1);
+}
+const date = parseProcessedThrough(html);
 
 const history = await readHistory();
 const entries = history?.entries ?? [];
