@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:13:09Z",
+  "updatedAt": "2026-12-22T18:01:46Z",
   "entries": [
     {
       "date": "2022-12-27",
@@ -530,6 +530,12 @@
       "date": "2026-10-19",
       "recordedAt": "2026-12-15T18:48:39Z",
       "lag": 57,
+      "source": "scrape"
+    },
+    {
+      "date": "2026-10-27",
+      "recordedAt": "2026-12-22T18:01:46Z",
+      "lag": 56,
       "source": "scrape"
     }
   ]
